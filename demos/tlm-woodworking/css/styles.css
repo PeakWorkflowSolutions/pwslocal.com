@@ -27,10 +27,10 @@ h3 { font-size: 1.25rem; }
 .top-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 10px; padding-bottom: 10px; }
 .logo { display: inline-block; background: var(--ink); padding: 5px; border-radius: 4px; text-decoration: none; }
 .logo-panel { display: block; background: #fff; padding: 6px 7px; }
-/* card logo: TLM / blue rule / WOODWORKING, turned to read bottom-to-top like the business card */
+/* card logo, horizontal: TLM / blue rule / WOODWORKING, all the same width */
 .logo-rot {
-  display: inline-block; writing-mode: vertical-rl; transform: rotate(180deg);
-  --s: 30px; /* TLM size; everything scales from it */
+  display: inline-block; text-align: center;
+  --s: 34px; /* TLM size; everything scales from it */
 }
 .logo-tlm {
   display: block; font: 800 var(--s)/.9 Montserrat, Arial, sans-serif; color: var(--blue);
@@ -159,11 +159,13 @@ h3 { font-size: 1.25rem; }
 
 /* business card replica */
 .bcard {
-  display: grid; grid-template-columns: auto 1fr; gap: 8px;
+  display: grid; grid-template-columns: 1fr; gap: 8px;
   background: var(--ink); padding: 8px; border-radius: 6px; max-width: 620px; margin: 24px 0 8px;
 }
 .bcard-logo { background: #fff; display: flex; align-items: center; justify-content: center; padding: 10px 8px; }
-.bcard-logo .logo-rot { --s: clamp(40px, 12vw, 66px); }
+.bcard-logo { padding: 16px; }
+.bcard-logo .logo-rot { --s: 60px; }
+@media (min-width: 600px) { .bcard { grid-template-columns: auto 1fr; } .bcard-logo { padding: 16px 22px; } }
 .bcard-info { background: #fff; padding: 16px 16px 14px; min-width: 0; }
 .bcard-name { margin: 0; font-weight: 600; color: #333; font-size: clamp(1rem, 4vw, 1.3rem); }
 .bcard-phone { display: block; font-weight: 600; color: #333; text-decoration: none; font-size: clamp(1.35rem, 6.4vw, 2.2rem); line-height: 1.15; }
