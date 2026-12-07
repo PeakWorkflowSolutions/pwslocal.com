@@ -1,6 +1,7 @@
 # TLM Woodworking demo — notes
 
 Static site: index.html, css/styles.css, js/scroller.js (photo arrows only), img/.
+Live demo: https://tlm-woodworking-selah.netlify.app (Netlify project tlm-woodworking-selah)
 Built only from the verified facts in the brief. `noindex` is set while it is a demo.
 
 ## Left off (TO-CONFIRM, ask Trevor)
