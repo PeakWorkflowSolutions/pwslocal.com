@@ -15,12 +15,13 @@ Built only from the verified facts in the brief. `noindex` is set while it is a 
 - Photos: which parts of the kitchen and great-room photos are his work (cabinets? island? ceiling?), are the vanity and table his, and when were they made/posted?
 
 ## Photos used
-- kitchen-black-oak.jpg: hero, and slide 1
-- great-room-build.jpg: slide 2 (great room during construction)
-- vanity-walnut.jpg: slide 3
+- kitchen-black-oak.jpg: hero, and "Cabinets & kitchens" grid
+- great-room-build.jpg: "Cabinets & kitchens" grid
+- vanity-walnut.jpg: "Cabinets & kitchens" grid
 - Before & after: table-slab-rough.jpg (before), table-finished-top.jpg (after)
-- Photo scroller (11 slides): kitchen, great room, vanity, plus table-finished-side, table-finished-top, table-slab-flattening,
-  table-slab-rough, table-slab-repair, table-slab-sanded, table-base-glueup, table-base-black
+- Coffee table scroller (8 steps, in build order): table-slab-flattening, table-slab-rough, table-slab-repair,
+  table-slab-sanded, table-base-glueup, table-base-black, table-finished-side, table-finished-top
+- Before & after above the scroller: table-slab-rough / table-finished-top
 - Captions say only what is visible. No dates, since post dates are not verified.
 
 ## Photos still needed
