@@ -15,7 +15,7 @@ Built only from the verified facts in the brief. `noindex` is set while it is a 
 - Photos: which parts of the kitchen and great-room photos are his work (cabinets? island? ceiling?), are the vanity and table his, and when were they made/posted?
 
 ## Photos used
-- kitchen-black-oak.jpg: hero, and "Cabinets & kitchens" grid
+- kitchen-black-oak.jpg: hero only
 - great-room-build.jpg: "Cabinets & kitchens" grid
 - vanity-walnut.jpg: "Cabinets & kitchens" grid
 - Before & after: table-slab-rough.jpg (before), table-finished-top.jpg (after)

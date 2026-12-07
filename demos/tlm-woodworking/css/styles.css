@@ -152,7 +152,7 @@ h3 { font-size: 1.25rem; }
   .hero { padding: 48px 0 64px; }
   .hero-grid { grid-template-columns: 1.1fr 1fr; align-items: center; gap: 48px; }
   .cards { grid-template-columns: repeat(3, 1fr); }
-  .grid3 { grid-template-columns: repeat(3, 1fr); }
+  .grid3 { grid-template-columns: repeat(2, 1fr); }
   .ba { gap: 20px; }
   .ba img { aspect-ratio: 5 / 4; }
   .slide { flex-basis: 420px; }
