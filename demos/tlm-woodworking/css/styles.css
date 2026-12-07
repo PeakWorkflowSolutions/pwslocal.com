@@ -9,7 +9,7 @@
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
-  font: 18px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font: 500 18px/1.6 Montserrat, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   color: var(--ink);
   background: #fff;
   padding-bottom: 64px; /* room for phone call bar */
@@ -17,23 +17,27 @@ body {
 img { max-width: 100%; height: auto; display: block; }
 a { color: var(--blue-dark); }
 h1, h2, h3 { color: var(--ink); line-height: 1.15; margin: 0 0 .5em; }
-h2 { font-family: "Archivo Black", Arial Black, sans-serif; font-weight: 400; font-size: clamp(1.8rem, 5vw, 2.4rem); }
+h2 { font-weight: 800; font-size: clamp(1.8rem, 5vw, 2.4rem); }
+h2::after { content: ""; display: block; width: 72px; height: 4px; background: var(--blue); margin-top: 12px; }
 h3 { font-size: 1.25rem; }
 .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
 
 /* header + logo */
 .top { border-bottom: 1px solid var(--line); background: #fff; position: sticky; top: 0; z-index: 10; }
 .top-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 10px; padding-bottom: 10px; }
-.logo {
-  display: inline-flex; align-items: center; gap: 6px;
-  border: 3px solid var(--ink); padding: 4px 8px 4px 10px;
-  text-decoration: none; background: #fff;
+.logo { display: inline-block; background: var(--ink); padding: 5px; border-radius: 4px; text-decoration: none; }
+.logo-panel { display: block; background: #fff; padding: 6px 7px; }
+/* card logo: TLM / blue rule / WOODWORKING, turned to read bottom-to-top like the business card */
+.logo-rot {
+  display: inline-block; writing-mode: vertical-rl; transform: rotate(180deg);
+  --s: 30px; /* TLM size; everything scales from it */
 }
-.logo-tlm { font-family: "Archivo Black", Arial Black, sans-serif; color: var(--blue); font-size: 2.1rem; line-height: 1; letter-spacing: -.02em; }
-.logo-word {
-  writing-mode: vertical-rl; transform: rotate(180deg);
-  font: 800 .5rem/1 system-ui, Arial, sans-serif; letter-spacing: .08em; color: var(--ink);
+.logo-tlm {
+  display: block; font: 800 var(--s)/.9 Montserrat, Arial, sans-serif; color: var(--blue);
+  letter-spacing: .02em; padding-block-end: calc(var(--s) * .12);
+  border-block-end: calc(var(--s) * .06) solid var(--blue); margin-block-end: calc(var(--s) * .1);
 }
+.logo-word { display: block; font: 600 calc(var(--s) * .247)/1 Montserrat, Arial, sans-serif; letter-spacing: .02em; color: var(--ink); text-align: center; }
 .top-call { display: none; font-weight: 700; text-decoration: none; color: var(--ink); }
 
 /* buttons */
@@ -53,8 +57,8 @@ h3 { font-size: 1.25rem; }
 /* hero */
 .hero { padding: 28px 0 40px; }
 .hero-grid { display: grid; gap: 24px; }
-.hero h1 { font-family: "Archivo Black", Arial Black, sans-serif; font-weight: 400; font-size: clamp(2.2rem, 8vw, 3.4rem); }
-.hero h1 span { display: block; font-family: system-ui, Arial, sans-serif; font-weight: 700; font-size: .45em; color: var(--blue-dark); margin-top: .4em; line-height: 1.3; }
+.hero h1 { font-weight: 800; letter-spacing: -.01em; font-size: clamp(2.2rem, 8vw, 3.4rem); }
+.hero h1 span { display: block; font-weight: 700; text-transform: uppercase; letter-spacing: .01em; font-size: .45em; color: var(--blue-dark); margin-top: .4em; line-height: 1.3; }
 .hero-line { font-size: 1.2rem; margin: 0; }
 .hero-lic { font-size: .95rem; color: #444; margin: 0; }
 .hero-photo { margin: 0; }
@@ -65,7 +69,8 @@ h3 { font-size: 1.25rem; }
 .section-gray { background: var(--gray); }
 .lede { font-size: 1.15rem; margin-top: 0; }
 .cards { display: grid; gap: 16px; }
-.card { border: 2px solid var(--ink); border-top: 8px solid var(--blue); border-radius: 8px; padding: 20px; background: #fff; }
+.card { border: 6px solid var(--ink); border-radius: 6px; padding: 20px; background: #fff; }
+.card .dash { padding-bottom: 12px; border-bottom: 3px solid var(--blue); margin-bottom: 12px; }
 .card p { margin: 0; }
 .sub { margin-top: 8px; }
 
@@ -116,7 +121,7 @@ h3 { font-size: 1.25rem; }
 .section-blue h2 { color: #fff; }
 .section-blue a { color: #fff; }
 .section-blue .btn-white { color: var(--ink); }
-.area { font-weight: 800; font-size: 1.15rem; margin: 0 0 8px; }
+.area { font-weight: 700; font-size: 1.05rem; margin: 0 0 8px; color: var(--blue-dark); text-transform: uppercase; letter-spacing: .03em; }
 .ig { margin: 0; }
 
 /* footer */
@@ -130,7 +135,7 @@ h3 { font-size: 1.25rem; }
   display: grid; grid-template-columns: repeat(3, 1fr);
   background: var(--ink); border-top: 3px solid var(--blue);
 }
-.callbar a { color: #fff; text-decoration: none; text-align: center; font-weight: 700; padding: 16px 0; }
+.callbar a { color: #fff; text-transform: uppercase; letter-spacing: .04em; text-decoration: none; text-align: center; font-weight: 700; padding: 16px 0; }
 .callbar a:first-child { background: var(--blue); }
 
 @media (min-width: 760px) {
@@ -147,3 +152,23 @@ h3 { font-size: 1.25rem; }
   .about { grid-template-columns: 1.4fr 1fr; align-items: start; gap: 48px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* card-style service labels: black dash, blue uppercase */
+.dash { text-transform: uppercase; color: var(--blue); font-weight: 700; letter-spacing: .01em; }
+.dash::before { content: "- "; color: var(--ink); }
+
+/* business card replica */
+.bcard {
+  display: grid; grid-template-columns: auto 1fr; gap: 8px;
+  background: var(--ink); padding: 8px; border-radius: 6px; max-width: 620px; margin: 24px 0 8px;
+}
+.bcard-logo { background: #fff; display: flex; align-items: center; justify-content: center; padding: 10px 8px; }
+.bcard-logo .logo-rot { --s: clamp(40px, 12vw, 66px); }
+.bcard-info { background: #fff; padding: 16px 16px 14px; min-width: 0; }
+.bcard-name { margin: 0; font-weight: 600; color: #333; font-size: clamp(1rem, 4vw, 1.3rem); }
+.bcard-phone { display: block; font-weight: 600; color: #333; text-decoration: none; font-size: clamp(1.35rem, 6.4vw, 2.2rem); line-height: 1.15; }
+.bcard-email { display: block; color: #333; text-decoration: none; font-size: clamp(.72rem, 3.3vw, 1rem); overflow-wrap: anywhere; padding-bottom: 10px; border-bottom: 4px solid var(--blue); margin-bottom: 10px; }
+.bcard-phone:hover, .bcard-email:hover { color: var(--blue-dark); }
+.dash-list { list-style: none; margin: 0; padding: 0; }
+.dash-list li { text-transform: uppercase; color: var(--blue); font-weight: 700; font-size: clamp(.85rem, 4vw, 1.2rem); line-height: 1.5; }
+.dash-list li::before { content: "- "; color: var(--ink); }
