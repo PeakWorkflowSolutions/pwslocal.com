@@ -157,20 +157,6 @@ h3 { font-size: 1.25rem; }
 .dash { text-transform: uppercase; color: var(--blue); font-weight: 700; letter-spacing: .01em; }
 .dash::before { content: "- "; color: var(--ink); }
 
-/* business card replica */
-.bcard {
-  display: grid; grid-template-columns: 1fr; gap: 8px;
-  background: var(--ink); padding: 8px; border-radius: 6px; max-width: 620px; margin: 24px 0 8px;
-}
-.bcard-logo { background: #fff; display: flex; align-items: center; justify-content: center; padding: 10px 8px; }
-.bcard-logo { padding: 16px; }
-.bcard-logo .logo-rot { --s: 60px; }
-@media (min-width: 600px) { .bcard { grid-template-columns: auto 1fr; } .bcard-logo { padding: 16px 22px; } }
-.bcard-info { background: #fff; padding: 16px 16px 14px; min-width: 0; }
-.bcard-name { margin: 0; font-weight: 600; color: #333; font-size: clamp(1rem, 4vw, 1.3rem); }
-.bcard-phone { display: block; font-weight: 600; color: #333; text-decoration: none; font-size: clamp(1.35rem, 6.4vw, 2.2rem); line-height: 1.15; }
-.bcard-email { display: block; color: #333; text-decoration: none; font-size: clamp(.72rem, 3.3vw, 1rem); overflow-wrap: anywhere; padding-bottom: 10px; border-bottom: 4px solid var(--blue); margin-bottom: 10px; }
-.bcard-phone:hover, .bcard-email:hover { color: var(--blue-dark); }
 .dash-list { list-style: none; margin: 0; padding: 0; }
 .dash-list li { text-transform: uppercase; color: var(--blue); font-weight: 700; font-size: clamp(.85rem, 4vw, 1.2rem); line-height: 1.5; }
 .dash-list li::before { content: "- "; color: var(--ink); }
